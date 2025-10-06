@@ -11,7 +11,7 @@ dependencies:
   flutter:
     sdk: flutter
   logic_expr_tree:
-    path: ../logic_expr_tree
+    path: https://github.com/Combifightet/logic_expr_tree.git
 
 dev_dependencies:
   flutter_test:
